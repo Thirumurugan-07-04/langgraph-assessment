@@ -1,0 +1,8 @@
+langgraph==0.2.74
+langchain-core==0.3.35
+pandas>=2.1.0
+yfinance==0.2.65
+# Provides a notebook kernel and execution support without installing a UI server.
+ipykernel==6.29.5
+nbconvert>=7.0.0
+pytest>=8.0.0
